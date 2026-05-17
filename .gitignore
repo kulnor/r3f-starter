@@ -15,8 +15,21 @@ dist-ssr
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
+.vscode-test/
 .idea
+
+# macOS
 .DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Visual Studio / VS Code related
 *.suo
 *.ntvs*
 *.njsproj
